@@ -1,11 +1,13 @@
 
 # HoloSpin
+> 一种基于旋转 LED 与视觉暂留的开源全息 3D 投影装置
 
-一种基于旋转 LED 的 DIY 全息 3D 投影装置  
-A DIY holographic 3D display based on rotating LEDs (Persistence of Vision)
+![MCU](https://img.shields.io/badge/MCU-STM32H743-blue)
+![PCB](https://img.shields.io/badge/PCB-已开源-green)
+![APP](https://img.shields.io/badge/APP-Android%20%7C%20iOS-lightgrey)
+![License](https://img.shields.io/badge/license-Apache--2.0-blue)
 
-![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)
-![Status](https://img.shields.io/badge/status-open%20source-brightgreen)
+![HoloSpin 运行效果](images/01.gif)
 
 ## 项目简介
 
@@ -24,6 +26,14 @@ https://youtube.com/shorts/9DkobsICISs?si=3pWz7Mw8PQuJoqw0
 https://youtube.com/shorts/9DkobsICISs?si=58bZ67is_DbAr2Z-
 
 https://youtube.com/shorts/NBvbbMMFv7Y?si=vaz2pHOAcwdI2C_Z
+
+## 零件列表
+
+![HoloSpin 零件列表](../images/11.jpg)
+
+## 最终效果
+
+![HoloSpin 最终效果](../images/1.jpg)
 
 ## 仓库结构
 
