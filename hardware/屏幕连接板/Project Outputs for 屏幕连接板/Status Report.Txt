@@ -1,0 +1,14 @@
+Source PCB Design фад╩а╛╫с╟Е-ф╢╟Е.PcbDoc contains embedded board array. It is recomended to generate individual BOM for each embedded board PCB design.
+
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [фад╩а╛╫с╟Е.PrjPcb]
+   Generated File[фад╩а╛╫с╟Е-ф╢╟Е.TXT]
+   Generated File[фад╩а╛╫с╟Е-ф╢╟Е.LDP]
+   Generated File[фад╩а╛╫с╟Е-ф╢╟Е.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 9:41:49 On 2023/11/11

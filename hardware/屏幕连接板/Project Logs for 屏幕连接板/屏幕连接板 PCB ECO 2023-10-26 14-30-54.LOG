@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=V- Pin=P8-2
+Change Component DesignItemId : Designator=P8 Old DesignItemId=Header 2 New DesignItemId=Header 3
+Change Component Footprint: Designator=P8 Old Footprint=HDR2X1_A New Footprint=HDR1X3
+Change Component Comment : Designator=P8 Old Comment=Header 2 New Comment=Header 3
+Change Component Description : Designator=P8 Old Description=Header, 2-Pin New Description=Header, 3-Pin
+Added Pin To Net: NetName=V- Pin=P8-3

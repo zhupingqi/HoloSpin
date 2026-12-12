@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=V- Pin=P8-3
+Change Component Footprint: Designator=P8 Old Footprint=HDR1X3 New Footprint=KF301-2P
+Change Component Comment : Designator=P8 Old Comment=Header 3 New Comment=KF301-2p
+Change component parameters: Designator = "P8" ("P8"); Footprint = "HDR1X3"; UniqueID = "\NHNVUNCA" ("\NHNVUNCA")
+Added Pin To Net: NetName=V- Pin=P8-2

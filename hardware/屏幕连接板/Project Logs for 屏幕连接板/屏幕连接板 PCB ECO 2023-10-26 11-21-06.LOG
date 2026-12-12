@@ -1,0 +1,7 @@
+Change Component Designator: OldDesignator=P? NewDesignator=P1
+Change Component Designator: OldDesignator=P? NewDesignator=P2
+Change Component Designator: OldDesignator=P? NewDesignator=P3
+Change Component Designator: OldDesignator=P? NewDesignator=P4
+Added Member To Class: ClassName=屏幕连接板 Member=Component P1 Header 6
+Added Member To Class: ClassName=屏幕连接板 Member=Component P2 Header 6
+Added Member To Class: ClassName=屏幕连接板 Member=Component P3 Header 6
