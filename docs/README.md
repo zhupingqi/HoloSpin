@@ -41,7 +41,7 @@ HoloSpin/
 
 ## 赞助与支持如果你觉得这个项目有帮助，欢迎支持：
 
-
+![微信](https://github.com/zhupingqi/HoloSpin/blob/main/docs/%E6%94%B6%E6%AC%BE%E7%A0%81.jpg?raw=true)
 
 https://www.paypal.com/ncp/payment/EKS3SACZ584BA
 
