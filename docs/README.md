@@ -20,7 +20,9 @@ HoloSpin 是一套开源的旋转式全息 3D 显示方案。通过高速旋转�
 ## 效果展示
 
 https://youtube.com/shorts/9DkobsICISs?si=3pWz7Mw8PQuJoqw0
+
 https://youtube.com/shorts/9DkobsICISs?si=58bZ67is_DbAr2Z-
+
 https://youtube.com/shorts/NBvbbMMFv7Y?si=vaz2pHOAcwdI2C_Z
 
 ## 仓库结构
