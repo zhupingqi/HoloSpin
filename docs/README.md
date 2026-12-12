@@ -37,3 +37,14 @@ HoloSpin/
 │   └── HoloSpin-HGC.zip
 ├── LICENSE
 └── README.md
+```
+
+## 赞助与支持如果你觉得这个项目有帮助，欢迎支持：
+
+
+
+https://www.paypal.com/ncp/payment/EKS3SACZ584BA
+
+## 致谢
+
+感谢所有对开源硬件和全息显示感兴趣的朋友。
