@@ -1,0 +1,577 @@
+Protel Design System Design Rule Check
+PCB File : E:\Work\È«Ï¢Í¶Ó°\3208led2²ã°å\3208ÆÁÄ»x8.PcbDoc
+Date     : 2023/10/18
+Time     : 15:12:14
+
+ERROR : More than 500 violations detected, DRC was stopped
+
+Processing Rule : Clearance Constraint (Gap=6mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*1_LED1-A(342.5mil,2661mil) on Top Layer And Pad D*2_LED1-A(394.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*1_LED2-A(2006.5mil,2661mil) on Top Layer And Pad D*2_LED2-A(2058.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*1_LED3-A(342.5mil,2245mil) on Top Layer And Pad D*2_LED3-A(394.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*1_LED4-A(2006.5mil,2245mil) on Top Layer And Pad D*2_LED4-A(2058.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*1_LED5-A(342.5mil,1829mil) on Top Layer And Pad D*2_LED5-A(394.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*1_LED6-A(2006.5mil,1829mil) on Top Layer And Pad D*2_LED6-A(2058.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*1_LED7-A(342.5mil,1413mil) on Top Layer And Pad D*2_LED7-A(394.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*1_LED8-A(2006.5mil,1413mil) on Top Layer And Pad D*2_LED8-A(2058.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*10_LED1-A(810.5mil,2661mil) on Top Layer And Pad D*11_LED1-A(862.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*9_LED1-A(758.5mil,2661mil) on Top Layer And Pad D*10_LED1-A(810.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*10_LED2-A(2474.5mil,2661mil) on Top Layer And Pad D*11_LED2-A(2526.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*9_LED2-A(2422.5mil,2661mil) on Top Layer And Pad D*10_LED2-A(2474.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*10_LED3-A(810.5mil,2245mil) on Top Layer And Pad D*11_LED3-A(862.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*9_LED3-A(758.5mil,2245mil) on Top Layer And Pad D*10_LED3-A(810.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*10_LED4-A(2474.5mil,2245mil) on Top Layer And Pad D*11_LED4-A(2526.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*9_LED4-A(2422.5mil,2245mil) on Top Layer And Pad D*10_LED4-A(2474.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*10_LED5-A(810.5mil,1829mil) on Top Layer And Pad D*11_LED5-A(862.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*9_LED5-A(758.5mil,1829mil) on Top Layer And Pad D*10_LED5-A(810.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*10_LED6-A(2474.5mil,1829mil) on Top Layer And Pad D*11_LED6-A(2526.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*9_LED6-A(2422.5mil,1829mil) on Top Layer And Pad D*10_LED6-A(2474.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*10_LED7-A(810.5mil,1413mil) on Top Layer And Pad D*11_LED7-A(862.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*9_LED7-A(758.5mil,1413mil) on Top Layer And Pad D*10_LED7-A(810.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*10_LED8-A(2474.5mil,1413mil) on Top Layer And Pad D*11_LED8-A(2526.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*9_LED8-A(2422.5mil,1413mil) on Top Layer And Pad D*10_LED8-A(2474.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*11_LED1-A(862.5mil,2661mil) on Top Layer And Pad D*12_LED1-A(914.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*11_LED2-A(2526.5mil,2661mil) on Top Layer And Pad D*12_LED2-A(2578.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*11_LED3-A(862.5mil,2245mil) on Top Layer And Pad D*12_LED3-A(914.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*11_LED4-A(2526.5mil,2245mil) on Top Layer And Pad D*12_LED4-A(2578.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*11_LED5-A(862.5mil,1829mil) on Top Layer And Pad D*12_LED5-A(914.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*11_LED6-A(2526.5mil,1829mil) on Top Layer And Pad D*12_LED6-A(2578.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*11_LED7-A(862.5mil,1413mil) on Top Layer And Pad D*12_LED7-A(914.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*11_LED8-A(2526.5mil,1413mil) on Top Layer And Pad D*12_LED8-A(2578.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*12_LED1-A(914.5mil,2661mil) on Top Layer And Pad D*13_LED1-A(966.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*12_LED2-A(2578.5mil,2661mil) on Top Layer And Pad D*13_LED2-A(2630.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*12_LED3-A(914.5mil,2245mil) on Top Layer And Pad D*13_LED3-A(966.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*12_LED4-A(2578.5mil,2245mil) on Top Layer And Pad D*13_LED4-A(2630.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*12_LED5-A(914.5mil,1829mil) on Top Layer And Pad D*13_LED5-A(966.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*12_LED6-A(2578.5mil,1829mil) on Top Layer And Pad D*13_LED6-A(2630.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*12_LED7-A(914.5mil,1413mil) on Top Layer And Pad D*13_LED7-A(966.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*12_LED8-A(2578.5mil,1413mil) on Top Layer And Pad D*13_LED8-A(2630.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*13_LED1-A(966.5mil,2661mil) on Top Layer And Pad D*14_LED1-A(1018.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*13_LED2-A(2630.5mil,2661mil) on Top Layer And Pad D*14_LED2-A(2682.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*13_LED3-A(966.5mil,2245mil) on Top Layer And Pad D*14_LED3-A(1018.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*13_LED4-A(2630.5mil,2245mil) on Top Layer And Pad D*14_LED4-A(2682.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*13_LED5-A(966.5mil,1829mil) on Top Layer And Pad D*14_LED5-A(1018.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*13_LED6-A(2630.5mil,1829mil) on Top Layer And Pad D*14_LED6-A(2682.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*13_LED7-A(966.5mil,1413mil) on Top Layer And Pad D*14_LED7-A(1018.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*13_LED8-A(2630.5mil,1413mil) on Top Layer And Pad D*14_LED8-A(2682.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*14_LED1-A(1018.5mil,2661mil) on Top Layer And Pad D*15_LED1-A(1070.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*14_LED2-A(2682.5mil,2661mil) on Top Layer And Pad D*15_LED2-A(2734.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*14_LED3-A(1018.5mil,2245mil) on Top Layer And Pad D*15_LED3-A(1070.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*14_LED4-A(2682.5mil,2245mil) on Top Layer And Pad D*15_LED4-A(2734.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*14_LED5-A(1018.5mil,1829mil) on Top Layer And Pad D*15_LED5-A(1070.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*14_LED6-A(2682.5mil,1829mil) on Top Layer And Pad D*15_LED6-A(2734.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*14_LED7-A(1018.5mil,1413mil) on Top Layer And Pad D*15_LED7-A(1070.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*14_LED8-A(2682.5mil,1413mil) on Top Layer And Pad D*15_LED8-A(2734.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*15_LED1-A(1070.5mil,2661mil) on Top Layer And Pad D*16_LED1-A(1122.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*15_LED2-A(2734.5mil,2661mil) on Top Layer And Pad D*16_LED2-A(2786.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*15_LED3-A(1070.5mil,2245mil) on Top Layer And Pad D*16_LED3-A(1122.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*15_LED4-A(2734.5mil,2245mil) on Top Layer And Pad D*16_LED4-A(2786.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*15_LED5-A(1070.5mil,1829mil) on Top Layer And Pad D*16_LED5-A(1122.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*15_LED6-A(2734.5mil,1829mil) on Top Layer And Pad D*16_LED6-A(2786.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*15_LED7-A(1070.5mil,1413mil) on Top Layer And Pad D*16_LED7-A(1122.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*15_LED8-A(2734.5mil,1413mil) on Top Layer And Pad D*16_LED8-A(2786.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*16_LED1-A(1122.5mil,2661mil) on Top Layer And Pad D*17_LED1-A(1174.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*16_LED2-A(2786.5mil,2661mil) on Top Layer And Pad D*17_LED2-A(2838.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*16_LED3-A(1122.5mil,2245mil) on Top Layer And Pad D*17_LED3-A(1174.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*16_LED4-A(2786.5mil,2245mil) on Top Layer And Pad D*17_LED4-A(2838.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*16_LED5-A(1122.5mil,1829mil) on Top Layer And Pad D*17_LED5-A(1174.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*16_LED6-A(2786.5mil,1829mil) on Top Layer And Pad D*17_LED6-A(2838.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*16_LED7-A(1122.5mil,1413mil) on Top Layer And Pad D*17_LED7-A(1174.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*16_LED8-A(2786.5mil,1413mil) on Top Layer And Pad D*17_LED8-A(2838.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*17_LED1-A(1174.5mil,2661mil) on Top Layer And Pad D*18_LED1-A(1226.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*17_LED2-A(2838.5mil,2661mil) on Top Layer And Pad D*18_LED2-A(2890.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*17_LED3-A(1174.5mil,2245mil) on Top Layer And Pad D*18_LED3-A(1226.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*17_LED4-A(2838.5mil,2245mil) on Top Layer And Pad D*18_LED4-A(2890.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*17_LED5-A(1174.5mil,1829mil) on Top Layer And Pad D*18_LED5-A(1226.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*17_LED6-A(2838.5mil,1829mil) on Top Layer And Pad D*18_LED6-A(2890.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*17_LED7-A(1174.5mil,1413mil) on Top Layer And Pad D*18_LED7-A(1226.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*17_LED8-A(2838.5mil,1413mil) on Top Layer And Pad D*18_LED8-A(2890.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*18_LED1-A(1226.5mil,2661mil) on Top Layer And Pad D*19_LED1-A(1278.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*18_LED2-A(2890.5mil,2661mil) on Top Layer And Pad D*19_LED2-A(2942.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*18_LED3-A(1226.5mil,2245mil) on Top Layer And Pad D*19_LED3-A(1278.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*18_LED4-A(2890.5mil,2245mil) on Top Layer And Pad D*19_LED4-A(2942.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*18_LED5-A(1226.5mil,1829mil) on Top Layer And Pad D*19_LED5-A(1278.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*18_LED6-A(2890.5mil,1829mil) on Top Layer And Pad D*19_LED6-A(2942.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*18_LED7-A(1226.5mil,1413mil) on Top Layer And Pad D*19_LED7-A(1278.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*18_LED8-A(2890.5mil,1413mil) on Top Layer And Pad D*19_LED8-A(2942.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*19_LED1-A(1278.5mil,2661mil) on Top Layer And Pad D*20_LED1-A(1330.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*19_LED2-A(2942.5mil,2661mil) on Top Layer And Pad D*20_LED2-A(2994.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*19_LED3-A(1278.5mil,2245mil) on Top Layer And Pad D*20_LED3-A(1330.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*19_LED4-A(2942.5mil,2245mil) on Top Layer And Pad D*20_LED4-A(2994.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*19_LED5-A(1278.5mil,1829mil) on Top Layer And Pad D*20_LED5-A(1330.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*19_LED6-A(2942.5mil,1829mil) on Top Layer And Pad D*20_LED6-A(2994.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*19_LED7-A(1278.5mil,1413mil) on Top Layer And Pad D*20_LED7-A(1330.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*19_LED8-A(2942.5mil,1413mil) on Top Layer And Pad D*20_LED8-A(2994.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*2_LED1-A(394.5mil,2661mil) on Top Layer And Pad D*3_LED1-A(446.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*2_LED2-A(2058.5mil,2661mil) on Top Layer And Pad D*3_LED2-A(2110.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*2_LED3-A(394.5mil,2245mil) on Top Layer And Pad D*3_LED3-A(446.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*2_LED4-A(2058.5mil,2245mil) on Top Layer And Pad D*3_LED4-A(2110.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*2_LED5-A(394.5mil,1829mil) on Top Layer And Pad D*3_LED5-A(446.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*2_LED6-A(2058.5mil,1829mil) on Top Layer And Pad D*3_LED6-A(2110.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*2_LED7-A(394.5mil,1413mil) on Top Layer And Pad D*3_LED7-A(446.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*2_LED8-A(2058.5mil,1413mil) on Top Layer And Pad D*3_LED8-A(2110.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*20_LED1-A(1330.5mil,2661mil) on Top Layer And Pad D*21_LED1-A(1382.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*20_LED2-A(2994.5mil,2661mil) on Top Layer And Pad D*21_LED2-A(3046.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*20_LED3-A(1330.5mil,2245mil) on Top Layer And Pad D*21_LED3-A(1382.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*20_LED4-A(2994.5mil,2245mil) on Top Layer And Pad D*21_LED4-A(3046.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*20_LED5-A(1330.5mil,1829mil) on Top Layer And Pad D*21_LED5-A(1382.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*20_LED6-A(2994.5mil,1829mil) on Top Layer And Pad D*21_LED6-A(3046.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*20_LED7-A(1330.5mil,1413mil) on Top Layer And Pad D*21_LED7-A(1382.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*20_LED8-A(2994.5mil,1413mil) on Top Layer And Pad D*21_LED8-A(3046.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*21_LED1-A(1382.5mil,2661mil) on Top Layer And Pad D*22_LED1-A(1434.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*21_LED2-A(3046.5mil,2661mil) on Top Layer And Pad D*22_LED2-A(3098.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*21_LED3-A(1382.5mil,2245mil) on Top Layer And Pad D*22_LED3-A(1434.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*21_LED4-A(3046.5mil,2245mil) on Top Layer And Pad D*22_LED4-A(3098.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*21_LED5-A(1382.5mil,1829mil) on Top Layer And Pad D*22_LED5-A(1434.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*21_LED6-A(3046.5mil,1829mil) on Top Layer And Pad D*22_LED6-A(3098.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*21_LED7-A(1382.5mil,1413mil) on Top Layer And Pad D*22_LED7-A(1434.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*21_LED8-A(3046.5mil,1413mil) on Top Layer And Pad D*22_LED8-A(3098.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*22_LED1-A(1434.5mil,2661mil) on Top Layer And Pad D*23_LED1-A(1486.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*22_LED2-A(3098.5mil,2661mil) on Top Layer And Pad D*23_LED2-A(3150.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*22_LED3-A(1434.5mil,2245mil) on Top Layer And Pad D*23_LED3-A(1486.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*22_LED4-A(3098.5mil,2245mil) on Top Layer And Pad D*23_LED4-A(3150.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*22_LED5-A(1434.5mil,1829mil) on Top Layer And Pad D*23_LED5-A(1486.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*22_LED6-A(3098.5mil,1829mil) on Top Layer And Pad D*23_LED6-A(3150.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*22_LED7-A(1434.5mil,1413mil) on Top Layer And Pad D*23_LED7-A(1486.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*22_LED8-A(3098.5mil,1413mil) on Top Layer And Pad D*23_LED8-A(3150.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*23_LED1-A(1486.5mil,2661mil) on Top Layer And Pad D*24_LED1-A(1538.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*23_LED2-A(3150.5mil,2661mil) on Top Layer And Pad D*24_LED2-A(3202.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*23_LED3-A(1486.5mil,2245mil) on Top Layer And Pad D*24_LED3-A(1538.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*23_LED4-A(3150.5mil,2245mil) on Top Layer And Pad D*24_LED4-A(3202.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*23_LED5-A(1486.5mil,1829mil) on Top Layer And Pad D*24_LED5-A(1538.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*23_LED6-A(3150.5mil,1829mil) on Top Layer And Pad D*24_LED6-A(3202.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*23_LED7-A(1486.5mil,1413mil) on Top Layer And Pad D*24_LED7-A(1538.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*23_LED8-A(3150.5mil,1413mil) on Top Layer And Pad D*24_LED8-A(3202.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*24_LED1-A(1538.5mil,2661mil) on Top Layer And Pad D*25_LED1-A(1590.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*24_LED2-A(3202.5mil,2661mil) on Top Layer And Pad D*25_LED2-A(3254.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*24_LED3-A(1538.5mil,2245mil) on Top Layer And Pad D*25_LED3-A(1590.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*24_LED4-A(3202.5mil,2245mil) on Top Layer And Pad D*25_LED4-A(3254.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*24_LED5-A(1538.5mil,1829mil) on Top Layer And Pad D*25_LED5-A(1590.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*24_LED6-A(3202.5mil,1829mil) on Top Layer And Pad D*25_LED6-A(3254.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*24_LED7-A(1538.5mil,1413mil) on Top Layer And Pad D*25_LED7-A(1590.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*24_LED8-A(3202.5mil,1413mil) on Top Layer And Pad D*25_LED8-A(3254.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*25_LED1-A(1590.5mil,2661mil) on Top Layer And Pad D*26_LED1-A(1642.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*25_LED2-A(3254.5mil,2661mil) on Top Layer And Pad D*26_LED2-A(3306.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*25_LED3-A(1590.5mil,2245mil) on Top Layer And Pad D*26_LED3-A(1642.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*25_LED4-A(3254.5mil,2245mil) on Top Layer And Pad D*26_LED4-A(3306.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*25_LED5-A(1590.5mil,1829mil) on Top Layer And Pad D*26_LED5-A(1642.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*25_LED6-A(3254.5mil,1829mil) on Top Layer And Pad D*26_LED6-A(3306.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*25_LED7-A(1590.5mil,1413mil) on Top Layer And Pad D*26_LED7-A(1642.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*25_LED8-A(3254.5mil,1413mil) on Top Layer And Pad D*26_LED8-A(3306.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*26_LED1-A(1642.5mil,2661mil) on Top Layer And Pad D*27_LED1-A(1694.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*26_LED2-A(3306.5mil,2661mil) on Top Layer And Pad D*27_LED2-A(3358.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*26_LED3-A(1642.5mil,2245mil) on Top Layer And Pad D*27_LED3-A(1694.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*26_LED4-A(3306.5mil,2245mil) on Top Layer And Pad D*27_LED4-A(3358.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*26_LED5-A(1642.5mil,1829mil) on Top Layer And Pad D*27_LED5-A(1694.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*26_LED6-A(3306.5mil,1829mil) on Top Layer And Pad D*27_LED6-A(3358.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*26_LED7-A(1642.5mil,1413mil) on Top Layer And Pad D*27_LED7-A(1694.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*26_LED8-A(3306.5mil,1413mil) on Top Layer And Pad D*27_LED8-A(3358.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*27_LED1-A(1694.5mil,2661mil) on Top Layer And Pad D*28_LED1-A(1746.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*27_LED2-A(3358.5mil,2661mil) on Top Layer And Pad D*28_LED2-A(3410.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*27_LED3-A(1694.5mil,2245mil) on Top Layer And Pad D*28_LED3-A(1746.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*27_LED4-A(3358.5mil,2245mil) on Top Layer And Pad D*28_LED4-A(3410.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*27_LED5-A(1694.5mil,1829mil) on Top Layer And Pad D*28_LED5-A(1746.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*27_LED6-A(3358.5mil,1829mil) on Top Layer And Pad D*28_LED6-A(3410.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*27_LED7-A(1694.5mil,1413mil) on Top Layer And Pad D*28_LED7-A(1746.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*27_LED8-A(3358.5mil,1413mil) on Top Layer And Pad D*28_LED8-A(3410.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*28_LED1-A(1746.5mil,2661mil) on Top Layer And Pad D*29_LED1-A(1798.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*28_LED2-A(3410.5mil,2661mil) on Top Layer And Pad D*29_LED2-A(3462.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*28_LED3-A(1746.5mil,2245mil) on Top Layer And Pad D*29_LED3-A(1798.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*28_LED4-A(3410.5mil,2245mil) on Top Layer And Pad D*29_LED4-A(3462.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*28_LED5-A(1746.5mil,1829mil) on Top Layer And Pad D*29_LED5-A(1798.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*28_LED6-A(3410.5mil,1829mil) on Top Layer And Pad D*29_LED6-A(3462.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*28_LED7-A(1746.5mil,1413mil) on Top Layer And Pad D*29_LED7-A(1798.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*28_LED8-A(3410.5mil,1413mil) on Top Layer And Pad D*29_LED8-A(3462.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*29_LED1-A(1798.5mil,2661mil) on Top Layer And Pad D*30_LED1-A(1850.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*29_LED2-A(3462.5mil,2661mil) on Top Layer And Pad D*30_LED2-A(3514.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*29_LED3-A(1798.5mil,2245mil) on Top Layer And Pad D*30_LED3-A(1850.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*29_LED4-A(3462.5mil,2245mil) on Top Layer And Pad D*30_LED4-A(3514.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*29_LED5-A(1798.5mil,1829mil) on Top Layer And Pad D*30_LED5-A(1850.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*29_LED6-A(3462.5mil,1829mil) on Top Layer And Pad D*30_LED6-A(3514.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*29_LED7-A(1798.5mil,1413mil) on Top Layer And Pad D*30_LED7-A(1850.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*29_LED8-A(3462.5mil,1413mil) on Top Layer And Pad D*30_LED8-A(3514.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*3_LED1-A(446.5mil,2661mil) on Top Layer And Pad D*4_LED1-A(498.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*3_LED2-A(2110.5mil,2661mil) on Top Layer And Pad D*4_LED2-A(2162.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*3_LED3-A(446.5mil,2245mil) on Top Layer And Pad D*4_LED3-A(498.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*3_LED4-A(2110.5mil,2245mil) on Top Layer And Pad D*4_LED4-A(2162.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*3_LED5-A(446.5mil,1829mil) on Top Layer And Pad D*4_LED5-A(498.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*3_LED6-A(2110.5mil,1829mil) on Top Layer And Pad D*4_LED6-A(2162.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*3_LED7-A(446.5mil,1413mil) on Top Layer And Pad D*4_LED7-A(498.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*3_LED8-A(2110.5mil,1413mil) on Top Layer And Pad D*4_LED8-A(2162.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*30_LED1-A(1850.5mil,2661mil) on Top Layer And Pad D*31_LED1-A(1902.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*30_LED2-A(3514.5mil,2661mil) on Top Layer And Pad D*31_LED2-A(3566.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*30_LED3-A(1850.5mil,2245mil) on Top Layer And Pad D*31_LED3-A(1902.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*30_LED4-A(3514.5mil,2245mil) on Top Layer And Pad D*31_LED4-A(3566.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*30_LED5-A(1850.5mil,1829mil) on Top Layer And Pad D*31_LED5-A(1902.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*30_LED6-A(3514.5mil,1829mil) on Top Layer And Pad D*31_LED6-A(3566.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*30_LED7-A(1850.5mil,1413mil) on Top Layer And Pad D*31_LED7-A(1902.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*30_LED8-A(3514.5mil,1413mil) on Top Layer And Pad D*31_LED8-A(3566.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*31_LED1-A(1902.5mil,2661mil) on Top Layer And Pad D*32_LED1-A(1954.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*31_LED2-A(3566.5mil,2661mil) on Top Layer And Pad D*32_LED2-A(3618.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*31_LED3-A(1902.5mil,2245mil) on Top Layer And Pad D*32_LED3-A(1954.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*31_LED4-A(3566.5mil,2245mil) on Top Layer And Pad D*32_LED4-A(3618.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*31_LED5-A(1902.5mil,1829mil) on Top Layer And Pad D*32_LED5-A(1954.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*31_LED6-A(3566.5mil,1829mil) on Top Layer And Pad D*32_LED6-A(3618.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*31_LED7-A(1902.5mil,1413mil) on Top Layer And Pad D*32_LED7-A(1954.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*31_LED8-A(3566.5mil,1413mil) on Top Layer And Pad D*32_LED8-A(3618.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*33_LED1-A(342.5mil,2609mil) on Top Layer And Pad D*34_LED1-A(394.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*33_LED2-A(2006.5mil,2609mil) on Top Layer And Pad D*34_LED2-A(2058.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*33_LED3-A(342.5mil,2193mil) on Top Layer And Pad D*34_LED3-A(394.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*33_LED4-A(2006.5mil,2193mil) on Top Layer And Pad D*34_LED4-A(2058.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*33_LED5-A(342.5mil,1777mil) on Top Layer And Pad D*34_LED5-A(394.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*33_LED6-A(2006.5mil,1777mil) on Top Layer And Pad D*34_LED6-A(2058.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*33_LED7-A(342.5mil,1361mil) on Top Layer And Pad D*34_LED7-A(394.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*33_LED8-A(2006.5mil,1361mil) on Top Layer And Pad D*34_LED8-A(2058.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*34_LED1-A(394.5mil,2609mil) on Top Layer And Pad D*35_LED1-A(446.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*34_LED2-A(2058.5mil,2609mil) on Top Layer And Pad D*35_LED2-A(2110.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*34_LED3-A(394.5mil,2193mil) on Top Layer And Pad D*35_LED3-A(446.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*34_LED4-A(2058.5mil,2193mil) on Top Layer And Pad D*35_LED4-A(2110.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*34_LED5-A(394.5mil,1777mil) on Top Layer And Pad D*35_LED5-A(446.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*34_LED6-A(2058.5mil,1777mil) on Top Layer And Pad D*35_LED6-A(2110.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*34_LED7-A(394.5mil,1361mil) on Top Layer And Pad D*35_LED7-A(446.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*34_LED8-A(2058.5mil,1361mil) on Top Layer And Pad D*35_LED8-A(2110.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*35_LED1-A(446.5mil,2609mil) on Top Layer And Pad D*36_LED1-A(498.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*35_LED2-A(2110.5mil,2609mil) on Top Layer And Pad D*36_LED2-A(2162.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*35_LED3-A(446.5mil,2193mil) on Top Layer And Pad D*36_LED3-A(498.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*35_LED4-A(2110.5mil,2193mil) on Top Layer And Pad D*36_LED4-A(2162.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*35_LED5-A(446.5mil,1777mil) on Top Layer And Pad D*36_LED5-A(498.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*35_LED6-A(2110.5mil,1777mil) on Top Layer And Pad D*36_LED6-A(2162.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*35_LED7-A(446.5mil,1361mil) on Top Layer And Pad D*36_LED7-A(498.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*35_LED8-A(2110.5mil,1361mil) on Top Layer And Pad D*36_LED8-A(2162.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*36_LED1-A(498.5mil,2609mil) on Top Layer And Pad D*37_LED1-A(550.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*36_LED2-A(2162.5mil,2609mil) on Top Layer And Pad D*37_LED2-A(2214.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*36_LED3-A(498.5mil,2193mil) on Top Layer And Pad D*37_LED3-A(550.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*36_LED4-A(2162.5mil,2193mil) on Top Layer And Pad D*37_LED4-A(2214.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*36_LED5-A(498.5mil,1777mil) on Top Layer And Pad D*37_LED5-A(550.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*36_LED6-A(2162.5mil,1777mil) on Top Layer And Pad D*37_LED6-A(2214.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*36_LED7-A(498.5mil,1361mil) on Top Layer And Pad D*37_LED7-A(550.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*36_LED8-A(2162.5mil,1361mil) on Top Layer And Pad D*37_LED8-A(2214.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*37_LED1-A(550.5mil,2609mil) on Top Layer And Pad D*38_LED1-A(602.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*37_LED2-A(2214.5mil,2609mil) on Top Layer And Pad D*38_LED2-A(2266.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*37_LED3-A(550.5mil,2193mil) on Top Layer And Pad D*38_LED3-A(602.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*37_LED4-A(2214.5mil,2193mil) on Top Layer And Pad D*38_LED4-A(2266.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*37_LED5-A(550.5mil,1777mil) on Top Layer And Pad D*38_LED5-A(602.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*37_LED6-A(2214.5mil,1777mil) on Top Layer And Pad D*38_LED6-A(2266.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*37_LED7-A(550.5mil,1361mil) on Top Layer And Pad D*38_LED7-A(602.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*37_LED8-A(2214.5mil,1361mil) on Top Layer And Pad D*38_LED8-A(2266.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*38_LED1-A(602.5mil,2609mil) on Top Layer And Pad D*39_LED1-A(654.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*38_LED2-A(2266.5mil,2609mil) on Top Layer And Pad D*39_LED2-A(2318.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*38_LED3-A(602.5mil,2193mil) on Top Layer And Pad D*39_LED3-A(654.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*38_LED4-A(2266.5mil,2193mil) on Top Layer And Pad D*39_LED4-A(2318.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*38_LED5-A(602.5mil,1777mil) on Top Layer And Pad D*39_LED5-A(654.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*38_LED6-A(2266.5mil,1777mil) on Top Layer And Pad D*39_LED6-A(2318.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*38_LED7-A(602.5mil,1361mil) on Top Layer And Pad D*39_LED7-A(654.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*38_LED8-A(2266.5mil,1361mil) on Top Layer And Pad D*39_LED8-A(2318.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*39_LED1-A(654.5mil,2609mil) on Top Layer And Pad D*40_LED1-A(706.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*39_LED2-A(2318.5mil,2609mil) on Top Layer And Pad D*40_LED2-A(2370.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*39_LED3-A(654.5mil,2193mil) on Top Layer And Pad D*40_LED3-A(706.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*39_LED4-A(2318.5mil,2193mil) on Top Layer And Pad D*40_LED4-A(2370.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*39_LED5-A(654.5mil,1777mil) on Top Layer And Pad D*40_LED5-A(706.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*39_LED6-A(2318.5mil,1777mil) on Top Layer And Pad D*40_LED6-A(2370.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*39_LED7-A(654.5mil,1361mil) on Top Layer And Pad D*40_LED7-A(706.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*39_LED8-A(2318.5mil,1361mil) on Top Layer And Pad D*40_LED8-A(2370.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*4_LED1-A(498.5mil,2661mil) on Top Layer And Pad D*5_LED1-A(550.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*4_LED2-A(2162.5mil,2661mil) on Top Layer And Pad D*5_LED2-A(2214.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*4_LED3-A(498.5mil,2245mil) on Top Layer And Pad D*5_LED3-A(550.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*4_LED4-A(2162.5mil,2245mil) on Top Layer And Pad D*5_LED4-A(2214.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*4_LED5-A(498.5mil,1829mil) on Top Layer And Pad D*5_LED5-A(550.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*4_LED6-A(2162.5mil,1829mil) on Top Layer And Pad D*5_LED6-A(2214.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*4_LED7-A(498.5mil,1413mil) on Top Layer And Pad D*5_LED7-A(550.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*4_LED8-A(2162.5mil,1413mil) on Top Layer And Pad D*5_LED8-A(2214.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*40_LED1-A(706.5mil,2609mil) on Top Layer And Pad D*41_LED1-A(758.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*40_LED2-A(2370.5mil,2609mil) on Top Layer And Pad D*41_LED2-A(2422.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*40_LED3-A(706.5mil,2193mil) on Top Layer And Pad D*41_LED3-A(758.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*40_LED4-A(2370.5mil,2193mil) on Top Layer And Pad D*41_LED4-A(2422.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*40_LED5-A(706.5mil,1777mil) on Top Layer And Pad D*41_LED5-A(758.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*40_LED6-A(2370.5mil,1777mil) on Top Layer And Pad D*41_LED6-A(2422.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*40_LED7-A(706.5mil,1361mil) on Top Layer And Pad D*41_LED7-A(758.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*40_LED8-A(2370.5mil,1361mil) on Top Layer And Pad D*41_LED8-A(2422.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*41_LED1-A(758.5mil,2609mil) on Top Layer And Pad D*42_LED1-A(810.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*41_LED2-A(2422.5mil,2609mil) on Top Layer And Pad D*42_LED2-A(2474.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*41_LED3-A(758.5mil,2193mil) on Top Layer And Pad D*42_LED3-A(810.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*41_LED4-A(2422.5mil,2193mil) on Top Layer And Pad D*42_LED4-A(2474.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*41_LED5-A(758.5mil,1777mil) on Top Layer And Pad D*42_LED5-A(810.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*41_LED6-A(2422.5mil,1777mil) on Top Layer And Pad D*42_LED6-A(2474.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*41_LED7-A(758.5mil,1361mil) on Top Layer And Pad D*42_LED7-A(810.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*41_LED8-A(2422.5mil,1361mil) on Top Layer And Pad D*42_LED8-A(2474.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*42_LED1-A(810.5mil,2609mil) on Top Layer And Pad D*43_LED1-A(862.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*42_LED2-A(2474.5mil,2609mil) on Top Layer And Pad D*43_LED2-A(2526.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*42_LED3-A(810.5mil,2193mil) on Top Layer And Pad D*43_LED3-A(862.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*42_LED4-A(2474.5mil,2193mil) on Top Layer And Pad D*43_LED4-A(2526.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*42_LED5-A(810.5mil,1777mil) on Top Layer And Pad D*43_LED5-A(862.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*42_LED6-A(2474.5mil,1777mil) on Top Layer And Pad D*43_LED6-A(2526.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*42_LED7-A(810.5mil,1361mil) on Top Layer And Pad D*43_LED7-A(862.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*42_LED8-A(2474.5mil,1361mil) on Top Layer And Pad D*43_LED8-A(2526.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*43_LED1-A(862.5mil,2609mil) on Top Layer And Pad D*44_LED1-A(914.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*43_LED2-A(2526.5mil,2609mil) on Top Layer And Pad D*44_LED2-A(2578.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*43_LED3-A(862.5mil,2193mil) on Top Layer And Pad D*44_LED3-A(914.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*43_LED4-A(2526.5mil,2193mil) on Top Layer And Pad D*44_LED4-A(2578.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*43_LED5-A(862.5mil,1777mil) on Top Layer And Pad D*44_LED5-A(914.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*43_LED6-A(2526.5mil,1777mil) on Top Layer And Pad D*44_LED6-A(2578.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*43_LED7-A(862.5mil,1361mil) on Top Layer And Pad D*44_LED7-A(914.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*43_LED8-A(2526.5mil,1361mil) on Top Layer And Pad D*44_LED8-A(2578.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*44_LED1-A(914.5mil,2609mil) on Top Layer And Pad D*45_LED1-A(966.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*44_LED2-A(2578.5mil,2609mil) on Top Layer And Pad D*45_LED2-A(2630.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*44_LED3-A(914.5mil,2193mil) on Top Layer And Pad D*45_LED3-A(966.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*44_LED4-A(2578.5mil,2193mil) on Top Layer And Pad D*45_LED4-A(2630.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*44_LED5-A(914.5mil,1777mil) on Top Layer And Pad D*45_LED5-A(966.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*44_LED6-A(2578.5mil,1777mil) on Top Layer And Pad D*45_LED6-A(2630.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*44_LED7-A(914.5mil,1361mil) on Top Layer And Pad D*45_LED7-A(966.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*44_LED8-A(2578.5mil,1361mil) on Top Layer And Pad D*45_LED8-A(2630.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*45_LED1-A(966.5mil,2609mil) on Top Layer And Pad D*46_LED1-A(1018.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*45_LED2-A(2630.5mil,2609mil) on Top Layer And Pad D*46_LED2-A(2682.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*45_LED3-A(966.5mil,2193mil) on Top Layer And Pad D*46_LED3-A(1018.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*45_LED4-A(2630.5mil,2193mil) on Top Layer And Pad D*46_LED4-A(2682.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*45_LED5-A(966.5mil,1777mil) on Top Layer And Pad D*46_LED5-A(1018.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*45_LED6-A(2630.5mil,1777mil) on Top Layer And Pad D*46_LED6-A(2682.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*45_LED7-A(966.5mil,1361mil) on Top Layer And Pad D*46_LED7-A(1018.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*45_LED8-A(2630.5mil,1361mil) on Top Layer And Pad D*46_LED8-A(2682.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*46_LED1-A(1018.5mil,2609mil) on Top Layer And Pad D*47_LED1-A(1070.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*46_LED2-A(2682.5mil,2609mil) on Top Layer And Pad D*47_LED2-A(2734.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*46_LED3-A(1018.5mil,2193mil) on Top Layer And Pad D*47_LED3-A(1070.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*46_LED4-A(2682.5mil,2193mil) on Top Layer And Pad D*47_LED4-A(2734.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*46_LED5-A(1018.5mil,1777mil) on Top Layer And Pad D*47_LED5-A(1070.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*46_LED6-A(2682.5mil,1777mil) on Top Layer And Pad D*47_LED6-A(2734.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*46_LED7-A(1018.5mil,1361mil) on Top Layer And Pad D*47_LED7-A(1070.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*46_LED8-A(2682.5mil,1361mil) on Top Layer And Pad D*47_LED8-A(2734.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*47_LED1-A(1070.5mil,2609mil) on Top Layer And Pad D*48_LED1-A(1122.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*47_LED2-A(2734.5mil,2609mil) on Top Layer And Pad D*48_LED2-A(2786.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*47_LED3-A(1070.5mil,2193mil) on Top Layer And Pad D*48_LED3-A(1122.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*47_LED4-A(2734.5mil,2193mil) on Top Layer And Pad D*48_LED4-A(2786.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*47_LED5-A(1070.5mil,1777mil) on Top Layer And Pad D*48_LED5-A(1122.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*47_LED6-A(2734.5mil,1777mil) on Top Layer And Pad D*48_LED6-A(2786.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*47_LED7-A(1070.5mil,1361mil) on Top Layer And Pad D*48_LED7-A(1122.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*47_LED8-A(2734.5mil,1361mil) on Top Layer And Pad D*48_LED8-A(2786.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*48_LED1-A(1122.5mil,2609mil) on Top Layer And Pad D*49_LED1-A(1174.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*48_LED2-A(2786.5mil,2609mil) on Top Layer And Pad D*49_LED2-A(2838.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*48_LED3-A(1122.5mil,2193mil) on Top Layer And Pad D*49_LED3-A(1174.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*48_LED4-A(2786.5mil,2193mil) on Top Layer And Pad D*49_LED4-A(2838.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*48_LED5-A(1122.5mil,1777mil) on Top Layer And Pad D*49_LED5-A(1174.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*48_LED6-A(2786.5mil,1777mil) on Top Layer And Pad D*49_LED6-A(2838.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*48_LED7-A(1122.5mil,1361mil) on Top Layer And Pad D*49_LED7-A(1174.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*48_LED8-A(2786.5mil,1361mil) on Top Layer And Pad D*49_LED8-A(2838.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*49_LED1-A(1174.5mil,2609mil) on Top Layer And Pad D*50_LED1-A(1226.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*49_LED2-A(2838.5mil,2609mil) on Top Layer And Pad D*50_LED2-A(2890.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*49_LED3-A(1174.5mil,2193mil) on Top Layer And Pad D*50_LED3-A(1226.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*49_LED4-A(2838.5mil,2193mil) on Top Layer And Pad D*50_LED4-A(2890.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*49_LED5-A(1174.5mil,1777mil) on Top Layer And Pad D*50_LED5-A(1226.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*49_LED6-A(2838.5mil,1777mil) on Top Layer And Pad D*50_LED6-A(2890.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*49_LED7-A(1174.5mil,1361mil) on Top Layer And Pad D*50_LED7-A(1226.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*49_LED8-A(2838.5mil,1361mil) on Top Layer And Pad D*50_LED8-A(2890.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*5_LED1-A(550.5mil,2661mil) on Top Layer And Pad D*6_LED1-A(602.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*5_LED2-A(2214.5mil,2661mil) on Top Layer And Pad D*6_LED2-A(2266.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*5_LED3-A(550.5mil,2245mil) on Top Layer And Pad D*6_LED3-A(602.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*5_LED4-A(2214.5mil,2245mil) on Top Layer And Pad D*6_LED4-A(2266.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*5_LED5-A(550.5mil,1829mil) on Top Layer And Pad D*6_LED5-A(602.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*5_LED6-A(2214.5mil,1829mil) on Top Layer And Pad D*6_LED6-A(2266.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*5_LED7-A(550.5mil,1413mil) on Top Layer And Pad D*6_LED7-A(602.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*5_LED8-A(2214.5mil,1413mil) on Top Layer And Pad D*6_LED8-A(2266.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*50_LED1-A(1226.5mil,2609mil) on Top Layer And Pad D*51_LED1-A(1278.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*50_LED2-A(2890.5mil,2609mil) on Top Layer And Pad D*51_LED2-A(2942.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*50_LED3-A(1226.5mil,2193mil) on Top Layer And Pad D*51_LED3-A(1278.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*50_LED4-A(2890.5mil,2193mil) on Top Layer And Pad D*51_LED4-A(2942.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*50_LED5-A(1226.5mil,1777mil) on Top Layer And Pad D*51_LED5-A(1278.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*50_LED6-A(2890.5mil,1777mil) on Top Layer And Pad D*51_LED6-A(2942.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*50_LED7-A(1226.5mil,1361mil) on Top Layer And Pad D*51_LED7-A(1278.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*50_LED8-A(2890.5mil,1361mil) on Top Layer And Pad D*51_LED8-A(2942.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*51_LED1-A(1278.5mil,2609mil) on Top Layer And Pad D*52_LED1-A(1330.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*51_LED2-A(2942.5mil,2609mil) on Top Layer And Pad D*52_LED2-A(2994.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*51_LED3-A(1278.5mil,2193mil) on Top Layer And Pad D*52_LED3-A(1330.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*51_LED4-A(2942.5mil,2193mil) on Top Layer And Pad D*52_LED4-A(2994.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*51_LED5-A(1278.5mil,1777mil) on Top Layer And Pad D*52_LED5-A(1330.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*51_LED6-A(2942.5mil,1777mil) on Top Layer And Pad D*52_LED6-A(2994.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*51_LED7-A(1278.5mil,1361mil) on Top Layer And Pad D*52_LED7-A(1330.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*51_LED8-A(2942.5mil,1361mil) on Top Layer And Pad D*52_LED8-A(2994.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*52_LED1-A(1330.5mil,2609mil) on Top Layer And Pad D*53_LED1-A(1382.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*52_LED2-A(2994.5mil,2609mil) on Top Layer And Pad D*53_LED2-A(3046.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*52_LED3-A(1330.5mil,2193mil) on Top Layer And Pad D*53_LED3-A(1382.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*52_LED4-A(2994.5mil,2193mil) on Top Layer And Pad D*53_LED4-A(3046.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*52_LED5-A(1330.5mil,1777mil) on Top Layer And Pad D*53_LED5-A(1382.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*52_LED6-A(2994.5mil,1777mil) on Top Layer And Pad D*53_LED6-A(3046.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*52_LED7-A(1330.5mil,1361mil) on Top Layer And Pad D*53_LED7-A(1382.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*52_LED8-A(2994.5mil,1361mil) on Top Layer And Pad D*53_LED8-A(3046.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*53_LED1-A(1382.5mil,2609mil) on Top Layer And Pad D*54_LED1-A(1434.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*53_LED2-A(3046.5mil,2609mil) on Top Layer And Pad D*54_LED2-A(3098.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*53_LED3-A(1382.5mil,2193mil) on Top Layer And Pad D*54_LED3-A(1434.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*53_LED4-A(3046.5mil,2193mil) on Top Layer And Pad D*54_LED4-A(3098.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*53_LED5-A(1382.5mil,1777mil) on Top Layer And Pad D*54_LED5-A(1434.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*53_LED6-A(3046.5mil,1777mil) on Top Layer And Pad D*54_LED6-A(3098.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*53_LED7-A(1382.5mil,1361mil) on Top Layer And Pad D*54_LED7-A(1434.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*53_LED8-A(3046.5mil,1361mil) on Top Layer And Pad D*54_LED8-A(3098.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*54_LED1-A(1434.5mil,2609mil) on Top Layer And Pad D*55_LED1-A(1486.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*54_LED2-A(3098.5mil,2609mil) on Top Layer And Pad D*55_LED2-A(3150.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*54_LED3-A(1434.5mil,2193mil) on Top Layer And Pad D*55_LED3-A(1486.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*54_LED4-A(3098.5mil,2193mil) on Top Layer And Pad D*55_LED4-A(3150.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*54_LED5-A(1434.5mil,1777mil) on Top Layer And Pad D*55_LED5-A(1486.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*54_LED6-A(3098.5mil,1777mil) on Top Layer And Pad D*55_LED6-A(3150.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*54_LED7-A(1434.5mil,1361mil) on Top Layer And Pad D*55_LED7-A(1486.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*54_LED8-A(3098.5mil,1361mil) on Top Layer And Pad D*55_LED8-A(3150.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*55_LED1-A(1486.5mil,2609mil) on Top Layer And Pad D*56_LED1-A(1538.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*55_LED2-A(3150.5mil,2609mil) on Top Layer And Pad D*56_LED2-A(3202.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*55_LED3-A(1486.5mil,2193mil) on Top Layer And Pad D*56_LED3-A(1538.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*55_LED4-A(3150.5mil,2193mil) on Top Layer And Pad D*56_LED4-A(3202.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*55_LED5-A(1486.5mil,1777mil) on Top Layer And Pad D*56_LED5-A(1538.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*55_LED6-A(3150.5mil,1777mil) on Top Layer And Pad D*56_LED6-A(3202.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*55_LED7-A(1486.5mil,1361mil) on Top Layer And Pad D*56_LED7-A(1538.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*55_LED8-A(3150.5mil,1361mil) on Top Layer And Pad D*56_LED8-A(3202.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*56_LED1-A(1538.5mil,2609mil) on Top Layer And Pad D*57_LED1-A(1590.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*56_LED2-A(3202.5mil,2609mil) on Top Layer And Pad D*57_LED2-A(3254.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*56_LED3-A(1538.5mil,2193mil) on Top Layer And Pad D*57_LED3-A(1590.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*56_LED4-A(3202.5mil,2193mil) on Top Layer And Pad D*57_LED4-A(3254.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*56_LED5-A(1538.5mil,1777mil) on Top Layer And Pad D*57_LED5-A(1590.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*56_LED6-A(3202.5mil,1777mil) on Top Layer And Pad D*57_LED6-A(3254.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*56_LED7-A(1538.5mil,1361mil) on Top Layer And Pad D*57_LED7-A(1590.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*56_LED8-A(3202.5mil,1361mil) on Top Layer And Pad D*57_LED8-A(3254.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*57_LED1-A(1590.5mil,2609mil) on Top Layer And Pad D*58_LED1-A(1642.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*57_LED2-A(3254.5mil,2609mil) on Top Layer And Pad D*58_LED2-A(3306.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*57_LED3-A(1590.5mil,2193mil) on Top Layer And Pad D*58_LED3-A(1642.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*57_LED4-A(3254.5mil,2193mil) on Top Layer And Pad D*58_LED4-A(3306.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*57_LED5-A(1590.5mil,1777mil) on Top Layer And Pad D*58_LED5-A(1642.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*57_LED6-A(3254.5mil,1777mil) on Top Layer And Pad D*58_LED6-A(3306.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*57_LED7-A(1590.5mil,1361mil) on Top Layer And Pad D*58_LED7-A(1642.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*57_LED8-A(3254.5mil,1361mil) on Top Layer And Pad D*58_LED8-A(3306.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*58_LED1-A(1642.5mil,2609mil) on Top Layer And Pad D*59_LED1-A(1694.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*58_LED2-A(3306.5mil,2609mil) on Top Layer And Pad D*59_LED2-A(3358.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*58_LED3-A(1642.5mil,2193mil) on Top Layer And Pad D*59_LED3-A(1694.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*58_LED4-A(3306.5mil,2193mil) on Top Layer And Pad D*59_LED4-A(3358.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*58_LED5-A(1642.5mil,1777mil) on Top Layer And Pad D*59_LED5-A(1694.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*58_LED6-A(3306.5mil,1777mil) on Top Layer And Pad D*59_LED6-A(3358.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*58_LED7-A(1642.5mil,1361mil) on Top Layer And Pad D*59_LED7-A(1694.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*58_LED8-A(3306.5mil,1361mil) on Top Layer And Pad D*59_LED8-A(3358.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*59_LED1-A(1694.5mil,2609mil) on Top Layer And Pad D*60_LED1-A(1746.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*59_LED2-A(3358.5mil,2609mil) on Top Layer And Pad D*60_LED2-A(3410.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*59_LED3-A(1694.5mil,2193mil) on Top Layer And Pad D*60_LED3-A(1746.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*59_LED4-A(3358.5mil,2193mil) on Top Layer And Pad D*60_LED4-A(3410.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*59_LED5-A(1694.5mil,1777mil) on Top Layer And Pad D*60_LED5-A(1746.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*59_LED6-A(3358.5mil,1777mil) on Top Layer And Pad D*60_LED6-A(3410.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*59_LED7-A(1694.5mil,1361mil) on Top Layer And Pad D*60_LED7-A(1746.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*59_LED8-A(3358.5mil,1361mil) on Top Layer And Pad D*60_LED8-A(3410.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*6_LED1-A(602.5mil,2661mil) on Top Layer And Pad D*7_LED1-A(654.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*6_LED2-A(2266.5mil,2661mil) on Top Layer And Pad D*7_LED2-A(2318.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*6_LED3-A(602.5mil,2245mil) on Top Layer And Pad D*7_LED3-A(654.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*6_LED4-A(2266.5mil,2245mil) on Top Layer And Pad D*7_LED4-A(2318.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*6_LED5-A(602.5mil,1829mil) on Top Layer And Pad D*7_LED5-A(654.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*6_LED6-A(2266.5mil,1829mil) on Top Layer And Pad D*7_LED6-A(2318.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*6_LED7-A(602.5mil,1413mil) on Top Layer And Pad D*7_LED7-A(654.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*6_LED8-A(2266.5mil,1413mil) on Top Layer And Pad D*7_LED8-A(2318.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*60_LED1-A(1746.5mil,2609mil) on Top Layer And Pad D*61_LED1-A(1798.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*60_LED2-A(3410.5mil,2609mil) on Top Layer And Pad D*61_LED2-A(3462.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*60_LED3-A(1746.5mil,2193mil) on Top Layer And Pad D*61_LED3-A(1798.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*60_LED4-A(3410.5mil,2193mil) on Top Layer And Pad D*61_LED4-A(3462.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*60_LED5-A(1746.5mil,1777mil) on Top Layer And Pad D*61_LED5-A(1798.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*60_LED6-A(3410.5mil,1777mil) on Top Layer And Pad D*61_LED6-A(3462.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*60_LED7-A(1746.5mil,1361mil) on Top Layer And Pad D*61_LED7-A(1798.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*60_LED8-A(3410.5mil,1361mil) on Top Layer And Pad D*61_LED8-A(3462.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*61_LED1-A(1798.5mil,2609mil) on Top Layer And Pad D*62_LED1-A(1850.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*61_LED2-A(3462.5mil,2609mil) on Top Layer And Pad D*62_LED2-A(3514.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*61_LED3-A(1798.5mil,2193mil) on Top Layer And Pad D*62_LED3-A(1850.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*61_LED4-A(3462.5mil,2193mil) on Top Layer And Pad D*62_LED4-A(3514.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*61_LED5-A(1798.5mil,1777mil) on Top Layer And Pad D*62_LED5-A(1850.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*61_LED6-A(3462.5mil,1777mil) on Top Layer And Pad D*62_LED6-A(3514.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*61_LED7-A(1798.5mil,1361mil) on Top Layer And Pad D*62_LED7-A(1850.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*61_LED8-A(3462.5mil,1361mil) on Top Layer And Pad D*62_LED8-A(3514.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*62_LED1-A(1850.5mil,2609mil) on Top Layer And Pad D*63_LED1-A(1902.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*62_LED2-A(3514.5mil,2609mil) on Top Layer And Pad D*63_LED2-A(3566.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*62_LED3-A(1850.5mil,2193mil) on Top Layer And Pad D*63_LED3-A(1902.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*62_LED4-A(3514.5mil,2193mil) on Top Layer And Pad D*63_LED4-A(3566.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*62_LED5-A(1850.5mil,1777mil) on Top Layer And Pad D*63_LED5-A(1902.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*62_LED6-A(3514.5mil,1777mil) on Top Layer And Pad D*63_LED6-A(3566.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*62_LED7-A(1850.5mil,1361mil) on Top Layer And Pad D*63_LED7-A(1902.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*62_LED8-A(3514.5mil,1361mil) on Top Layer And Pad D*63_LED8-A(3566.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED1 Between Pad D*63_LED1-A(1902.5mil,2609mil) on Top Layer And Pad D*64_LED1-A(1954.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED2 Between Pad D*63_LED2-A(3566.5mil,2609mil) on Top Layer And Pad D*64_LED2-A(3618.5mil,2609mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED3 Between Pad D*63_LED3-A(1902.5mil,2193mil) on Top Layer And Pad D*64_LED3-A(1954.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED4 Between Pad D*63_LED4-A(3566.5mil,2193mil) on Top Layer And Pad D*64_LED4-A(3618.5mil,2193mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED5 Between Pad D*63_LED5-A(1902.5mil,1777mil) on Top Layer And Pad D*64_LED5-A(1954.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED6 Between Pad D*63_LED6-A(3566.5mil,1777mil) on Top Layer And Pad D*64_LED6-A(3618.5mil,1777mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED7 Between Pad D*63_LED7-A(1902.5mil,1361mil) on Top Layer And Pad D*64_LED7-A(1954.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED39_LED8 Between Pad D*63_LED8-A(3566.5mil,1361mil) on Top Layer And Pad D*64_LED8-A(3618.5mil,1361mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED38_LED8 Between Pad D*65_LED8-A(2006.5mil,1309mil) on Top Layer And Pad D*66_LED8-A(2058.5mil,1309mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED38_LED8 Between Pad D*67_LED8-A(2110.5mil,1309mil) on Top Layer And Pad D*68_LED8-A(2162.5mil,1309mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*7_LED1-A(654.5mil,2661mil) on Top Layer And Pad D*8_LED1-A(706.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*7_LED2-A(2318.5mil,2661mil) on Top Layer And Pad D*8_LED2-A(2370.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*7_LED3-A(654.5mil,2245mil) on Top Layer And Pad D*8_LED3-A(706.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*7_LED4-A(2318.5mil,2245mil) on Top Layer And Pad D*8_LED4-A(2370.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*7_LED5-A(654.5mil,1829mil) on Top Layer And Pad D*8_LED5-A(706.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*7_LED6-A(2318.5mil,1829mil) on Top Layer And Pad D*8_LED6-A(2370.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*7_LED7-A(654.5mil,1413mil) on Top Layer And Pad D*8_LED7-A(706.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*7_LED8-A(2318.5mil,1413mil) on Top Layer And Pad D*8_LED8-A(2370.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED38_LED8 Between Pad D*71_LED8-A(2318.5mil,1309mil) on Top Layer And Pad D*72_LED8-A(2370.5mil,1309mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED38_LED8 Between Pad D*79_LED8-A(2734.5mil,1309mil) on Top Layer And Pad D*80_LED8-A(2786.5mil,1309mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED1 Between Pad D*8_LED1-A(706.5mil,2661mil) on Top Layer And Pad D*9_LED1-A(758.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED2 Between Pad D*8_LED2-A(2370.5mil,2661mil) on Top Layer And Pad D*9_LED2-A(2422.5mil,2661mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED3 Between Pad D*8_LED3-A(706.5mil,2245mil) on Top Layer And Pad D*9_LED3-A(758.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED4 Between Pad D*8_LED4-A(2370.5mil,2245mil) on Top Layer And Pad D*9_LED4-A(2422.5mil,2245mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED5 Between Pad D*8_LED5-A(706.5mil,1829mil) on Top Layer And Pad D*9_LED5-A(758.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED6 Between Pad D*8_LED6-A(2370.5mil,1829mil) on Top Layer And Pad D*9_LED6-A(2422.5mil,1829mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED7 Between Pad D*8_LED7-A(706.5mil,1413mil) on Top Layer And Pad D*9_LED7-A(758.5mil,1413mil) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net LED40_LED8 Between Pad D*8_LED8-A(2370.5mil,1413mil) on Top Layer And Pad D*9_LED8-A(2422.5mil,1413mil) on Top Layer 
+Rule Violations :500
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=6mil) (Max=20mil) (Preferred=10mil) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=1mil) (Max=100mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=10mil) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+Rule Violations :0
+
+Processing Rule : Room LED4 (Bounding Region = (1968.504mil, 1843mil, 3632.504mil, 2259mil) (InComponentClass('LED4'))
+Rule Violations :0
+
+Processing Rule : Room LED2 (Bounding Region = (1968.504mil, 2259mil, 3632.504mil, 2675mil) (InComponentClass('LED2'))
+Rule Violations :0
+
+Processing Rule : Room LED8 (Bounding Region = (1968.504mil, 1011mil, 3632.504mil, 1427mil) (InComponentClass('LED8'))
+Rule Violations :0
+
+Processing Rule : Room LED6 (Bounding Region = (1968.504mil, 1427mil, 3632.504mil, 1843mil) (InComponentClass('LED6'))
+Rule Violations :0
+
+Processing Rule : Room LED1 (Bounding Region = (304.504mil, 2259mil, 1968.504mil, 2675mil) (InComponentClass('LED1'))
+Rule Violations :0
+
+Processing Rule : Room LED3 (Bounding Region = (304.504mil, 1843mil, 1968.504mil, 2259mil) (InComponentClass('LED3'))
+Rule Violations :0
+
+Processing Rule : Room 3208ÆÁÄ»x8 (Bounding Region = (1655mil, 270mil, 2375mil, 575mil) (InComponentClass('3208ÆÁÄ»x8'))
+Rule Violations :0
+
+Processing Rule : Room LED7 (Bounding Region = (304.504mil, 1011mil, 1968.504mil, 1427mil) (InComponentClass('LED7'))
+Rule Violations :0
+
+Processing Rule : Room LED5 (Bounding Region = (304.504mil, 1427mil, 1968.504mil, 1843mil) (InComponentClass('LED5'))
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+
+Violations Detected : 500
+Waived Violations : 0
+Time Elapsed        : 00:00:00
