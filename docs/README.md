@@ -4,7 +4,7 @@
 
 ![MCU](https://img.shields.io/badge/MCU-STM32H743-blue)
 ![PCB](https://img.shields.io/badge/PCB-已开源-green)
-![APP](https://img.shields.io/badge/APP-Android%20%7C%20iOS-lightgrey)
+![APP](https://img.shields.io/badge/APP-Android-lightgrey)
 ![License](https://img.shields.io/badge/license-Apache--2.0-blue)
 
 ![HoloSpin 运行效果](images/01.gif)
