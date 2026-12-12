@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=PWM Pin=P5-1
+Removed Pin From Net: NetName=V+ Pin=P5-3
+Removed Pin From Net: NetName=V- Pin=P5-4
+Removed Pin From Net: NetName=V+ Pin=P6-1
+Removed Pin From Net: NetName=V- Pin=P6-2
+Removed Pin From Net: NetName=V+ Pin=P7-1
+Removed Pin From Net: NetName=V+ Pin=P7-2
+Removed Pin From Net: NetName=V- Pin=P7-3
+Removed Pin From Net: NetName=V- Pin=P7-4
+Removed Pin From Net: NetName=PWM Pin=P8-1
+Removed Pin From Net: NetName=PWM Pin=P8-2
+Removed Pin From Net: NetName=V- Pin=P8-3
+Removed Pin From Net: NetName=V- Pin=P8-4
+Removed Pin From Net: NetName=V+ Pin=P9-1
+Removed Pin From Net: NetName=V- Pin=P9-2
