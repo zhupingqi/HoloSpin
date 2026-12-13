@@ -19,6 +19,7 @@ HoloSpin 是一套开源的旋转式全息 3D 显示方案。通过高速旋转�
 - 固件源码（基于 STM32H743）
 - 配套手机控制 APP
 - 详细物料清单与组装文档
+- STL 3D打印文件
 
 ## 效果展示
 
@@ -46,6 +47,7 @@ HoloSpin/
 │   ├── HoloSpin-H743/    # 主控固件
 │   ├── HoloSpin-HGC.apk  # 手机控制 APP
 │   └── HoloSpin-HGC.zip
+├── STL                   # 3D打印文件
 ├── LICENSE
 └── README.md
 ```
