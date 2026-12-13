@@ -101,3 +101,15 @@ H743 工程依赖 STM32 HAL、FatFS 和相应 CubeMX 配置。仓库中的 `.ioc
 ## 许可证
 
 本项目采用 [Apache License 2.0](LICENSE)。
+
+## 欢迎支持
+
+如果你觉得这个项目对你有帮助，欢迎支持。
+
+![微信收款码](docs/%E6%94%B6%E6%AC%BE%E7%A0%81.jpg)
+
+[PayPal 捐赠](https://www.paypal.com/ncp/payment/EKS3SACZ584BA)
+
+## 致谢
+
+感谢所有对开源硬件和全息显示感兴趣的朋友。
