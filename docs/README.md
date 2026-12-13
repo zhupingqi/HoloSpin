@@ -8,7 +8,7 @@
 ![PC](https://img.shields.io/badge/PC-C%23%20%2F%20.NET-512BD4?logo=dotnet&logoColor=white)
 ![License](https://img.shields.io/badge/license-Apache--2.0-blue)
 
-![HoloSpin 运行效果](images/01.gif)
+![HoloSpin 运行效果](../images/01.gif)
 
 ## 项目简介
 
