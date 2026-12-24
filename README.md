@@ -229,3 +229,7 @@ If this project helps you, support is welcome.
 ### Acknowledgements
 
 Thanks to everyone interested in open-source hardware and holographic displays.
+
+# DIY kit
+
+![DIY kit](images/3.png)
